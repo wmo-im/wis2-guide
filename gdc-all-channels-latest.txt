@@ -492,6 +492,7 @@ urn:wmo:md:sa-ncm:observations.surface.synop-bufr,data/core/weather/surface-base
 urn:wmo:md:sa-ncm:observations.surface.temp-bufr,data/core/weather/surface-based-observations/temp
 urn:wmo:md:sc-seychelles-met:core.surface-based-observations.synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:sd-sma:core.surface-based-observations.synop,data/core/weather/surface-based-observations/synop
+urn:wmo:md:se-smhi:core.climate.surface-based-observations.monthly,data/core/climate/surface-based-observations/monthly
 urn:wmo:md:se-smhi:core.surface-based-observations.synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:se-smhi:recommended.surface-based-observations.ship,data/recommended/weather/surface-based-observations/ship
 urn:wmo:md:se-smhi:recommended.surface-based-observations.synop,data/recommended/weather/surface-based-observations/synop
