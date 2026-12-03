@@ -39,6 +39,7 @@ urn:wmo:md:bn-bdmd:climat,data/core/weather/experimental/climate/monthly-observa
 urn:wmo:md:bn-bdmd:pibal,data/core/weather/experimental/upper-air-observations/pibal
 urn:wmo:md:bn-bdmd:temp,data/core/weather/surface-based-observations/temp
 urn:wmo:md:br-inmet:alerts,data/core/weather/advisories-warnings
+urn:wmo:md:br-inmet:alerts,data/core/weather/surface-based-observations/temp
 urn:wmo:md:br-inmet:daycli,data/core/climate/surface-based-observations/daily
 urn:wmo:md:br-inmet:other,data/core/weather/surface-based-observations/synop
 urn:wmo:md:br-inmet:synop,data/core/weather/surface-based-observations/synop
