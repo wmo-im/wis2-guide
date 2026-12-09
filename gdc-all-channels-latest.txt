@@ -400,6 +400,8 @@ urn:wmo:md:it-meteoam:observations.surface.synop-bufr,data/core/weather/surface-
 urn:wmo:md:it-meteoam:observations.surface.temp-bufr,data/core/weather/surface-based-observations/temp
 urn:wmo:md:jm-msj:core.surface-based-observations.synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:jm-msj:metars,data/recommended/weather/aviation/metar
+urn:wmo:md:jp-jma:geps-tropical-cyclone-vortex-variables,data/core/weather/prediction/forecast/medium-range/probabilistic/trajectory
+urn:wmo:md:jp-jma:gsm-tropical-cyclone-vortex-variables,data/core/weather/prediction/forecast/medium-range/deterministic/trajectory
 urn:wmo:md:jp-jma:synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:jp-jma:tsunami,data/core/weather/maritime-safety-information/warnings
 urn:wmo:md:ke-meteo:synop-dataset-surface-observations,data/core/weather/surface-based-observations/synop
