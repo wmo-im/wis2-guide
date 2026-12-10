@@ -274,6 +274,7 @@ urn:wmo:md:hk-hko:http:core.weather.space-based-observations.noaa-18.amsu-a,data
 urn:wmo:md:hk-hko:surface-weather-observations:ship,data/core/weather/surface-based-observations/ship
 urn:wmo:md:hn-cenaos:uspxz9,data/core/weather/surface-based-observations/synop
 urn:wmo:md:id-bmkg:climate-surface-based-observations,data/core/climate/surface-based-observations/daily
+urn:wmo:md:id-bmkg:daycli,data/core/climate/surface-based-observations/daily
 urn:wmo:md:id-bmkg:ship,data/core/weather/surface-based-observations/ship
 urn:wmo:md:id-bmkg:surface-based-observations,data/core/weather/surface-based-observations/synop
 urn:wmo:md:id-bmkg:temp,data/core/weather/surface-based-observations/temp
