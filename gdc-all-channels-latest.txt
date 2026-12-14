@@ -583,6 +583,8 @@ urn:wmo:md:uk-metoffice-wmc:weather.prediction.forecast.global,data/core/weather
 urn:wmo:md:uk-metoffice-wmc:weather.prediction.forecast.global-10km,data/recommended/weather/prediction/forecast/medium-range/deterministic/global
 urn:wmo:md:uk-metoffice-wmc:weather.prediction.forecast.global-tc,data/core/weather/prediction/forecast/medium-range/deterministic/trajectory
 urn:wmo:md:uk-metoffice-wmc:weather.prediction.forecast.mogreps-g-tc,data/core/weather/prediction/forecast/medium-range/probabilistic/trajectory
+urn:wmo:md:uk-metoffice:ocean.surface-based-observations.animal-borne-sensors.animal-borne-ocean-profilers,data/core/ocean/surface-based-observations/animal-borne-sensors
+urn:wmo:md:uk-metoffice:ocean.surface-based-observations.autonomous-underwater-vehicles.marine-gliders,data/core/ocean/surface-based-observations/autonomous-underwater-vehicles
 urn:wmo:md:uk-metoffice:ocean.surface-based-observations.drifting-ocean-profilers.uk-argo-float,data/core/ocean/surface-based-observations/drifting-ocean-profilers
 urn:wmo:md:uk-metoffice:ocean.surface-based-observations.moored-buoys-and-moorings.moored-buoys,data/core/ocean/surface-based-observations/moored-buoys-and-moorings
 urn:wmo:md:uk-metoffice:ocean.surface-based-observations.ship-sub-surface.research-vessel-ctd,data/core/ocean/surface-based-observations/ship-sub-surface
