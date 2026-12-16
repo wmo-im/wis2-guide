@@ -215,7 +215,9 @@ urn:wmo:md:dz-meteoalgerie:temp-21hours,data/core/weather/surface-based-observat
 urn:wmo:md:ec-inamhi:wf0wys,data/core/weather/surface-based-observations/synop
 urn:wmo:md:es-aemet:climate-surface-based-observations.climat-monthly,data/core/climate/surface-based-observations/monthly
 urn:wmo:md:es-aemet:climate-surface-based-observations.daily,data/core/climate/surface-based-observations/daily
+urn:wmo:md:es-aemet:ocean-surface-based-observations.wave-buoys,data/core/ocean/surface-based-observations/wave-buoys
 urn:wmo:md:es-aemet:weather-aviation.airmet,data/recommended/weather/aviation
+urn:wmo:md:es-aemet:weather-aviation.sigmet,data/recommended/weather/experimental/aviation/sigmet
 urn:wmo:md:es-aemet:weather-prediction.forecast-short-range,data/core/weather/prediction/forecast/short-range
 urn:wmo:md:es-aemet:weather-surface-based-observations.ship,data/core/weather/surface-based-observations/ship
 urn:wmo:md:es-aemet:weather-surface-based-observations.synop,data/core/weather/surface-based-observations/synop
