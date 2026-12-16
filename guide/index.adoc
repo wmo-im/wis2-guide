@@ -17,7 +17,7 @@
 |===
 |{set:cellbgcolor:#FFFFFF}
 |[big]*World Meteorological Organization*
-|Date: {docdate}
+|Date: 2026-12-16
 |Version: {version}
 |Document status: APPROVED
 |Revision history: see <<_revision_history,Annex A>>
