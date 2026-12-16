@@ -59,7 +59,7 @@ The full set of the WIS2 monitoring metrics is given in WMO: WIS2 Metric Hierarc
 * A Global Cache:
 ** Should support a minimum of 100 GB of data in the cache;
 ** Should support a minimum of 1 000 simultaneous downloads;
-** Could limit the number of simultaneous connections from a user (known by its originating source IP) to not less than sixteen;
+** Could limit the number of simultaneous connections from a user (known by its originating source IP) to not less than 16;
 ** Could limit the bandwidth usage of the service to 1 Gb/s.
 * A Global Discovery Catalogue:
 ** Should support a minimum of 20 000 metadata records;
@@ -81,7 +81,7 @@ The service level is the reference for the suspension and revocation procedures 
 
 ===== 2.7.2.6 Assessment methodology
 
-For each calendar month, the proportion of time during which the Global Service was operational is determined. The conditions under which a Global Service is considered operational vary by category and are set out in the per-component operational criteria in section 2.7.2.9. The time during which the Global Service is not operational is determined from the operational metrics published by the Global Service and by the Sensor Centres against those criteria, by aggregating the time intervals during which one or more of the per-component operational criteria are not met. Scheduled maintenance windows notified in advance to the WMO Secretariat are excluded from this time, provided that the total duration of such windows does not exceed four hours per calendar month, unless an exception has been approved by SC-IMT. SC-IMT will also exclude hours where Global Service operation is adversely affected by conditions beyond the control of the operator. The Global Service meets the service level for the calendar month where the proportion of operational time is not less than the value set out in section 2.7.2.5 and 2.7.2.9.
+For each calendar month, the proportion of time during which the Global Service was operational is determined. The conditions under which a Global Service is considered operational vary by category and are set out in the per-component operational criteria in section 2.7.2.9. The time during which the Global Service is not operational is determined from the operational metrics published by the Global Service and by the Sensor Centres against those criteria, by aggregating the time intervals during which one or more of the per-component operational criteria are not met. Scheduled maintenance windows notified in advance to the WMO Secretariat are excluded from this time, provided that the total duration of such windows does not exceed four hours per calendar month, unless an exception has been approved by SC-IMT. SC-IMT will also exclude hours where Global Service operation is adversely affected by conditions beyond the control of the operator. All excluded hours should be documented and deducted from both the total service downtime and the monthly assessment period (denominator) when calculating service availability, ensuring consistent treatment of approved maintenance windows and conditions beyond the operator’s control. The Global Service meets the service level for the calendar month where the proportion of operational time is not less than the value set out in section 2.7.2.5 and 2.7.2.9.
 
 In the event of an incident affecting the operation of Global Service, the operating Member should maintain a record of the start time, the end time, and affected criteria. These incident records, while not themselves binding, support the determination of operational time and provide operational context for the dashboards and statistical summaries provided by the Global Monitors.
 
@@ -111,9 +111,7 @@ Restoration of a suspended Global Service to WIS 2.0 operations is confirmed by 
  
 The operational criteria specific to each category of designated Global Service are set out below. These criteria define what constitutes operational performance for the purposes of the service level and inform the determination of downtime for each component. The service level stated for each Global Service is used for the performance-management procedures of the Manual. The design-capacity figures for each category remain as set out in 2.7.2.3. The detailed assessment methodology and Key Performance Indicators (KPIs) corresponding to each criterion are set out in Appendix A, and the detailed technical checks are maintained by the WMO Secretariat on behalf of SC-IMT and published as a technical reference.
 
-For a Global Broker, the service level is not less than 98 per cent of operational time per calendar month.
- 
-For a Global Cache, the service level is not less than 98 per cent of operational time per calendar month.
+For a Global Broker and Global Cache, the service level is not less than 98 per cent of operational time per calendar month.
 
 ==== 2.7.3 Global Broker
 

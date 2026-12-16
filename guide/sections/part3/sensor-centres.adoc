@@ -15,8 +15,8 @@ Beyond WIS 2.0 itself, a Sensor Centre relies on WIS 2.0 Global Services and Nod
 
 "Sensor Centre" is a generic term to describe additional components to measure various aspects including (but not limited to):
 
-* the quality and performance of Global Services
-* the conformance of the products exchanged with the agreed WMO Regulations (e.g., RBON)
+* The quality and performance of Global Services
+* The conformance of the products exchanged with the agreed WMO Regulations (e.g., RBON)
 
 Each type of Sensor Centre will result in a set of metrics that will be used to measure and evaluate WIS 2.0 Global Services and Nodes.
 
@@ -24,7 +24,7 @@ A Sensor Centre may also provide logs, in addition to the defined metrics, throu
 
 Sensor Centres monitoring the Global Services that are critical to the function of WIS 2.0 are described below: Sensor Centre Global Broker, Sensor Centre Global Cache, and Sensor Centre Global Discovery Catalogue. Multiple instances of each of these Sensor Centre types are deployed globally to provide a Regional perspective on Global Service performance. 
 
-Given that Sensors Centres may be used to monitor any function in WIS 2.0, additional Sensor Centre types may be used to meet other requirements, such as validation of GBON or RBON compliance. 
+Given that Sensor Centres may be used to monitor any function in WIS 2.0, additional Sensor Centre types may be used to meet other requirements, such as validation of GBON or RBON compliance. 
 
 Any Member may choose to design and operate a Sensor Centre to meet the needs they identify. They may also choose to propose a new recipe for the WIS2 Cookbook that describes what their Sensor Centre monitors and how it functions. Where a Sensor Centre has an official role unrelated to WIS2 (e.g., in support of RBON compliance) the responsible body for that function may assert their own governance requirements regarding their designation and operation. Sensor Centres supporting the formal monitoring of WIS2 - including contributing to the objective evaluation of Global Service performance - are governed by INFCOM. SC-IMT welcomes proposals for new Sensor Centre types that contribute to the formal monitoring of WIS2. Members are invited to contact the Secretariat with details of their Sensor Centre and implementation evidence.
 
@@ -64,9 +64,9 @@ In WIS 2.0 each Global Cache is independent of the other Global Caches. Accordin
 
 it is therefore interesting to verify, for example:
 
-. what is the average delay to cache the data made available by WIS2 Node
-. are all files published as _core data_ (and with `cache: true` in the Notification Message) by WIS2 Nodes are effectively available in all Global Caches
-. are files missed by some Global Cache or more critically by all Global Caches
+1. What is the average delay to cache the data made available by WIS2 Node
+2. Are all files published as _core data_ (and with `cache: true` in the Notification Message) by WIS2 Nodes are effectively available in all Global Caches
+3. Are files missed by some Global Cache or more critically by all Global Caches
 
 Such metrics would provide useful information to identify problems, to help Global Caches to fix them, to define KPI that could be used to objectively measure the effective performance of the Cache.
 

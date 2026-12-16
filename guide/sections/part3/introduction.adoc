@@ -6,13 +6,15 @@ Alongside the core set of Global Services defined, Additional Global Services an
 
 Additional Global Services:
 
-* provide value added capabilities and insights into WIS2
-* are not required components of WIS2
-* may be provided with various access control policies depending on their scope
+* Provide value added capabilities and insights into WIS2;
+* Are not required components of WIS2;
+* May be provided with various access control policies depending on their scope.
 
 Sensor Centres:
 
-* provide continuous measurement and assessment on WIS2 functions
+* Provide continuous measurement and assessment on WIS2 functions.
+
+A register of such approved additional Global components should be publicly available on the WMO website with a brief description of the assignments and services. 
 
 ==== 3.1.2 Designation procedure for Additional Components
 
@@ -33,7 +35,7 @@ The designation of an Additional Component involves the following steps:
 ** In coordination with the WMO Secretariat and SC-IMT, the principal GISC of the Member country or territory from where the Additional Component will operate will assess technical compliance with specifications of WIS2 (e.g., provision of metrics, provision of WIS2 Monitor Event messages) and the specification of the Additional Component defined in this Guide.
 ** Following successful technical compliance validation, the principal GISC undertakes a pre-operational assessment of the Additional Component for a period not less than one month. The GISC, in coordination with WMO Secretariat and SC-IMT, will facilitate connection with the Global Services if required. This assessment includes verifying interoperability with Global Services and validating performance against any KPIs defined for the Additional Component. During the pre-operational testing the Additional Component and any outputs it provides will be marked as experimental.
 * Approve the designation of the Additional Component.
-** Based on the findings of the technical validation and operational assessment, SC-IMT will consider the service offer and provide a recommendation to President of INFCOM for approval. In cases where the proposal is rejected, SC-IMT will provide constructive feedback to the requestor.
+** Based on the findings of the technical validation and operational assessment, SC-IMT will consider the service offer and provide a recommendation to INFCOM for approval. In cases where the proposal is rejected, SC-IMT will provide constructive feedback to the requestor.
 * Add new Additional Component to WIS2 (if approved).
 ** The Additional Component is added to the list of designated Additional Components maintained and published by the WMO Secretariat.
 ** Experimental marking is removed. 
