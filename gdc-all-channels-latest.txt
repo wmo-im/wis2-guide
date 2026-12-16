@@ -40,7 +40,6 @@ urn:wmo:md:bn-bdmd:pibal,data/core/weather/experimental/upper-air-observations/p
 urn:wmo:md:bn-bdmd:temp,data/core/weather/surface-based-observations/temp
 urn:wmo:md:br-inmet:alerts,data/core/weather/advisories-warnings
 urn:wmo:md:br-inmet:daycli,data/core/climate/surface-based-observations/daily
-urn:wmo:md:br-inmet:other,data/core/weather/surface-based-observations/synop
 urn:wmo:md:br-inmet:synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:br-inmet:synop-man,data/core/weather/surface-based-observations/synop
 urn:wmo:md:br-inmet:upper-air,data/core/weather/surface-based-observations/temp
@@ -283,7 +282,6 @@ urn:wmo:md:hk-hko:core.weather.surface-based-observations.wind-profile-radar,dat
 urn:wmo:md:hk-hko:http:core.weather.space-based-observations.noaa-18.amsu-a,data/core/weather/space-based-observations/noaa-18/amsu-a
 urn:wmo:md:hk-hko:surface-weather-observations:ship,data/core/weather/surface-based-observations/ship
 urn:wmo:md:hn-cenaos:uspxz9,data/core/weather/surface-based-observations/synop
-urn:wmo:md:id-bmkg:climate-surface-based-observations,data/core/climate/surface-based-observations/daily
 urn:wmo:md:id-bmkg:daycli,data/core/climate/surface-based-observations/daily
 urn:wmo:md:id-bmkg:ship,data/core/weather/surface-based-observations/ship
 urn:wmo:md:id-bmkg:surface-based-observations,data/core/weather/surface-based-observations/synop
@@ -297,7 +295,6 @@ urn:wmo:md:il-ims:climate.climate-monthly,data/core/climate/surface-based-observ
 urn:wmo:md:il-ims:weather.observations.international,data/core/weather/surface-based-observations/synop
 urn:wmo:md:il-ims:weather.observations.swob-realtime,data/core/weather/surface-based-observations/synop
 urn:wmo:md:il-ims:weather.observations.temp,data/core/weather/surface-based-observations/temp
-urn:wmo:md:in-imd:cap_alerts,data/core/weather/advisories-warnings
 urn:wmo:md:in-imd:mdv5s5,data/core/ocean/surface-based-observations/drifting-buoys
 urn:wmo:md:in-imd:osycw0,data/core/ocean/surface-based-observations/drifting-buoys
 urn:wmo:md:in-imd:satellite,data/core/weather/space-based-observations/insat-3dr/imager
