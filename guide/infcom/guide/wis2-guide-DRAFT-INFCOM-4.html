@@ -222,7 +222,7 @@ body {
 <li><a href="#_3_1_3_decommissioning_procedure_for_additional_components">3.1.3 Decommissioning procedure for Additional Components</a></li>
 </ul>
 </li>
-<li><a href="#_3_2_other_global_services">3.2 Other Global Services</a>
+<li><a href="#_3_2_additional_global_services">3.2 Additional Global Services</a>
 <ul class="sectlevel3">
 <li><a href="#_3_2_1_global_replay">3.2.1 Global Replay</a></li>
 </ul>
@@ -1777,7 +1777,7 @@ body {
 <p>Should support a minimum of 1 000 simultaneous downloads;</p>
 </li>
 <li>
-<p>Could limit the number of simultaneous connections from a user (known by its originating source IP) to not less than sixteen;</p>
+<p>Could limit the number of simultaneous connections from a user (known by its originating source IP) to not less than 16;</p>
 </li>
 <li>
 <p>Could limit the bandwidth usage of the service to 1 Gb/s.</p>
@@ -1835,7 +1835,7 @@ body {
 <div class="sect4">
 <h5 id="_2_7_2_6_assessment_methodology"><a class="anchor" href="#_2_7_2_6_assessment_methodology"></a>2.7.2.6 Assessment methodology</h5>
 <div class="paragraph">
-<p>For each calendar month, the proportion of time during which the Global Service was operational is determined. The conditions under which a Global Service is considered operational vary by category and are set out in the per-component operational criteria in section 2.7.2.9. The time during which the Global Service is not operational is determined from the operational metrics published by the Global Service and by the Sensor Centres against those criteria, by aggregating the time intervals during which one or more of the per-component operational criteria are not met. Scheduled maintenance windows notified in advance to the WMO Secretariat are excluded from this time, provided that the total duration of such windows does not exceed four hours per calendar month, unless an exception has been approved by SC-IMT. SC-IMT will also exclude hours where Global Service operation is adversely affected by conditions beyond the control of the operator. The Global Service meets the service level for the calendar month where the proportion of operational time is not less than the value set out in section 2.7.2.5 and 2.7.2.9.</p>
+<p>For each calendar month, the proportion of time during which the Global Service was operational is determined. The conditions under which a Global Service is considered operational vary by category and are set out in the per-component operational criteria in section 2.7.2.9. The time during which the Global Service is not operational is determined from the operational metrics published by the Global Service and by the Sensor Centres against those criteria, by aggregating the time intervals during which one or more of the per-component operational criteria are not met. Scheduled maintenance windows notified in advance to the WMO Secretariat are excluded from this time, provided that the total duration of such windows does not exceed four hours per calendar month, unless an exception has been approved by SC-IMT. SC-IMT will also exclude hours where Global Service operation is adversely affected by conditions beyond the control of the operator. All excluded hours should be documented and deducted from both the total service downtime and the monthly assessment period (denominator) when calculating service availability, ensuring consistent treatment of approved maintenance windows and conditions beyond the operator’s control. The Global Service meets the service level for the calendar month where the proportion of operational time is not less than the value set out in section 2.7.2.5 and 2.7.2.9.</p>
 </div>
 <div class="paragraph">
 <p>In the event of an incident affecting the operation of Global Service, the operating Member should maintain a record of the start time, the end time, and affected criteria. These incident records, while not themselves binding, support the determination of operational time and provide operational context for the dashboards and statistical summaries provided by the Global Monitors.</p>
@@ -1881,10 +1881,7 @@ body {
 <p>The operational criteria specific to each category of designated Global Service are set out below. These criteria define what constitutes operational performance for the purposes of the service level and inform the determination of downtime for each component. The service level stated for each Global Service is used for the performance-management procedures of the Manual. The design-capacity figures for each category remain as set out in 2.7.2.3. The detailed assessment methodology and Key Performance Indicators (KPIs) corresponding to each criterion are set out in Appendix A, and the detailed technical checks are maintained by the WMO Secretariat on behalf of SC-IMT and published as a technical reference.</p>
 </div>
 <div class="paragraph">
-<p>For a Global Broker, the service level is not less than 98 per cent of operational time per calendar month.</p>
-</div>
-<div class="paragraph">
-<p>For a Global Cache, the service level is not less than 98 per cent of operational time per calendar month.</p>
+<p>For a Global Broker and Global Cache, the service level is not less than 98 per cent of operational time per calendar month.</p>
 </div>
 </div>
 <div class="sect3">
@@ -2766,7 +2763,7 @@ federated catalogue.  ODIS data will be published as recommended data as per the
 <div class="ulist">
 <ul>
 <li>
-<p>dedicated topic structure (<code>monitor/a/wis2/&lt;centre-id&gt;</code>), where <code>&lt;centre-id&gt;</code> is the centre identifier of the subject that the event notification is pertaining to</p>
+<p>Dedicated topic structure (<code>monitor/a/wis2/&lt;centre-id&gt;</code>), where <code>&lt;centre-id&gt;</code> is the centre identifier of the subject that the event notification is pertaining to</p>
 </li>
 <li>
 <p>WIS2 Monitoring Event Message (WMEM) leveraging the CloudEvents specification</p>
@@ -2795,13 +2792,13 @@ federated catalogue.  ODIS data will be published as recommended data as per the
 <div class="ulist">
 <ul>
 <li>
-<p>provide value added capabilities and insights into WIS2</p>
+<p>Provide value added capabilities and insights into WIS2;</p>
 </li>
 <li>
-<p>are not required components of WIS2</p>
+<p>Are not required components of WIS2;</p>
 </li>
 <li>
-<p>may be provided with various access control policies depending on their scope</p>
+<p>May be provided with various access control policies depending on their scope.</p>
 </li>
 </ul>
 </div>
@@ -2811,9 +2808,12 @@ federated catalogue.  ODIS data will be published as recommended data as per the
 <div class="ulist">
 <ul>
 <li>
-<p>provide continuous measurement and assessment on WIS2 functions</p>
+<p>Provide continuous measurement and assessment on WIS2 functions.</p>
 </li>
 </ul>
+</div>
+<div class="paragraph">
+<p>A register of such approved additional Global components should be publicly available on the WMO website with a brief description of the assignments and services.</p>
 </div>
 </div>
 <div class="sect3">
@@ -2880,7 +2880,7 @@ federated catalogue.  ODIS data will be published as recommended data as per the
 <div class="ulist">
 <ul>
 <li>
-<p>Based on the findings of the technical validation and operational assessment, SC-IMT will consider the service offer and provide a recommendation to President of INFCOM for approval. In cases where the proposal is rejected, SC-IMT will provide constructive feedback to the requestor.</p>
+<p>Based on the findings of the technical validation and operational assessment, SC-IMT will consider the service offer and provide a recommendation to INFCOM for approval. In cases where the proposal is rejected, SC-IMT will provide constructive feedback to the requestor.</p>
 </li>
 </ul>
 </div>
@@ -2909,9 +2909,9 @@ federated catalogue.  ODIS data will be published as recommended data as per the
 </div>
 </div>
 <div class="sect2">
-<h3 id="_3_2_other_global_services"><a class="anchor" href="#_3_2_other_global_services"></a>3.2 Other Global Services</h3>
+<h3 id="_3_2_additional_global_services"><a class="anchor" href="#_3_2_additional_global_services"></a>3.2 Additional Global Services</h3>
 <div class="paragraph">
-<p>A Member wishing to operate a Service defined in this Guide must submit a service offer as per the designation process described in 3.1.2 Designation procedure for Additional Components.</p>
+<p>A Member wishing to operate an Additional Global Service defined in this Guide must submit a service offer as per the designation process described in 3.1.2 Designation procedure for Additional Components.</p>
 </div>
 <div class="sect3">
 <h4 id="_3_2_1_global_replay"><a class="anchor" href="#_3_2_1_global_replay"></a>3.2.1 Global Replay</h4>
@@ -3141,10 +3141,10 @@ Centres can provide external feedback on WIS 2.0 functions to trigger corrective
 <div class="ulist">
 <ul>
 <li>
-<p>the quality and performance of Global Services</p>
+<p>The quality and performance of Global Services</p>
 </li>
 <li>
-<p>the conformance of the products exchanged with the agreed WMO Regulations (e.g., RBON)</p>
+<p>The conformance of the products exchanged with the agreed WMO Regulations (e.g., RBON)</p>
 </li>
 </ul>
 </div>
@@ -3158,7 +3158,7 @@ Centres can provide external feedback on WIS 2.0 functions to trigger corrective
 <p>Sensor Centres monitoring the Global Services that are critical to the function of WIS 2.0 are described below: Sensor Centre Global Broker, Sensor Centre Global Cache, and Sensor Centre Global Discovery Catalogue. Multiple instances of each of these Sensor Centre types are deployed globally to provide a Regional perspective on Global Service performance.</p>
 </div>
 <div class="paragraph">
-<p>Given that Sensors Centres may be used to monitor any function in WIS 2.0, additional Sensor Centre types may be used to meet other requirements, such as validation of GBON or RBON compliance.</p>
+<p>Given that Sensor Centres may be used to monitor any function in WIS 2.0, additional Sensor Centre types may be used to meet other requirements, such as validation of GBON or RBON compliance.</p>
 </div>
 <div class="paragraph">
 <p>Any Member may choose to design and operate a Sensor Centre to meet the needs they identify. They may also choose to propose a new recipe for the WIS2 Cookbook that describes what their Sensor Centre monitors and how it functions. Where a Sensor Centre has an official role unrelated to WIS2 (e.g., in support of RBON compliance) the responsible body for that function may assert their own governance requirements regarding their designation and operation. Sensor Centres supporting the formal monitoring of WIS2 - including contributing to the objective evaluation of Global Service performance - are governed by INFCOM. SC-IMT welcomes proposals for new Sensor Centre types that contribute to the formal monitoring of WIS2. Members are invited to contact the Secretariat with details of their Sensor Centre and implementation evidence.</p>
@@ -3237,13 +3237,13 @@ Centres can provide external feedback on WIS 2.0 functions to trigger corrective
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>what is the average delay to cache the data made available by WIS2 Node</p>
+<p>What is the average delay to cache the data made available by WIS2 Node</p>
 </li>
 <li>
-<p>are all files published as <em>core data</em> (and with <code>cache: true</code> in the Notification Message) by WIS2 Nodes are effectively available in all Global Caches</p>
+<p>Are all files published as <em>core data</em> (and with <code>cache: true</code> in the Notification Message) by WIS2 Nodes are effectively available in all Global Caches</p>
 </li>
 <li>
-<p>are files missed by some Global Cache or more critically by all Global Caches</p>
+<p>Are files missed by some Global Cache or more critically by all Global Caches</p>
 </li>
 </ol>
 </div>
@@ -4389,7 +4389,7 @@ Centres can provide external feedback on WIS 2.0 functions to trigger corrective
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-12-16 17:09:22 UTC
+Last updated 2026-12-18 17:49:36 UTC
 </div>
 </div>
 </body>
