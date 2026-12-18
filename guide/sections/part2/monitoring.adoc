@@ -4,7 +4,7 @@ WIS2 is comprised of Global Services providing highly available services for dis
 
 Using the WIS2 Monitoring Events (WME) standard, Global Services can publish events using MQTT as the publish-subscribe protocol as follows:
 
-* dedicated topic structure (``monitor/a/wis2/<centre-id>``), where ``<centre-id>`` is the centre identifier of the subject that the event notification is pertaining to
+* Dedicated topic structure (``monitor/a/wis2/<centre-id>``), where ``<centre-id>`` is the centre identifier of the subject that the event notification is pertaining to
 * WIS2 Monitoring Event Message (WMEM) leveraging the CloudEvents specification
 
 For more information, see _Manual on WIS_, Volume II – APPENDIX G. WIS2 MONITORING EVENTS.
