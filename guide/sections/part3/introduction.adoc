@@ -2,7 +2,7 @@
 
 ==== 3.1.1 Value-added capabilities
 
-Alongside the core set of Global Services defined, Additional Global Services and Sensor Centres provide value-added capabilities within WIS2.
+Alongside the core set of Global Services defined, additional Global Services and Sensor Centres provide value-added capabilities within WIS2.
 
 Additional Global Services:
 

@@ -9,7 +9,7 @@ As described in the Manual on WIS, Volume II, WIS 2.0 is a collective, distribut
 
 All WIS 2.0 components have defined metrics and conditions on those metrics to trigger alerts.
 
-The Global Monitor collects the metrics and presents them a suite of dashboards enabling observability, visuaization and analysis.
+The Global Monitor collects the metrics and presents them a suite of dashboards enabling observability, visualization and analysis.
 
 Beyond WIS 2.0 itself, a Sensor Centre relies on WIS 2.0 Global Services and Nodes. It implements further processing on any component of the WIS 2.0 architecture.  This processing results in additional metrics which can also be provided to dashboards, within or external to WIS 2.0.
 
@@ -62,7 +62,7 @@ In WIS 2.0 each Global Cache is independent of the other Global Caches. Accordin
 
 `Global Caches will operate independently of one another. Each Global Cache will hold a full copy of the cache – although there may be small differences between the various Global Caches as data availability notification messages propagate through WIS to each one. There is no formal synchronization between Global Caches.`
 
-it is therefore interesting to verify, for example:
+It is therefore interesting to verify, for example:
 
 1. What is the average delay to cache the data made available by WIS2 Node
 2. Are all files published as _core data_ (and with `cache: true` in the Notification Message) by WIS2 Nodes are effectively available in all Global Caches
