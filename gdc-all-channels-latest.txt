@@ -268,6 +268,7 @@ urn:wmo:md:hk-hko:core.climate.surface-based-observations.monthly,data/core/clim
 urn:wmo:md:hk-hko:core.surface-based-observations.ship,data/core/weather/surface-based-observations/ship
 urn:wmo:md:hk-hko:core.surface-based-observations.synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:hk-hko:core.surface-based-observations.temp,data/core/weather/surface-based-observations/temp
+urn:wmo:md:hk-hko:core.weather.maritime-safety-information.warnings.tsunami,data/core/weather/maritime-safety-information/warnings
 urn:wmo:md:hk-hko:core.weather.space-based-observations.metop-b.amsu-a,data/core/weather/space-based-observations/metop-b/amsu-a
 urn:wmo:md:hk-hko:core.weather.space-based-observations.metop-b.mhs,data/core/weather/space-based-observations/metop-b/mhs
 urn:wmo:md:hk-hko:core.weather.space-based-observations.metop-c.amsu-a,data/core/weather/space-based-observations/metop-c/amsu-a
