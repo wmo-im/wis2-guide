@@ -11,11 +11,11 @@ The operational status of a Global Broker is assessed against two KPIs, both mea
  
 ==== A.1.1 Message completeness KPI
  
-This KPI measures the percentage of WIS2 Notification Messages (WNM) received by Sensor Centre Global Broker from a Global Broker, within a defined cut-off time, compared against a baseline derived from all Global Brokers.
+This KPI measures the percentage of WIS2 Notification Messages (WNM) received by the Sensor Centre Global Broker from a Global Broker, within a defined cut-off time, compared against a baseline derived from all Global Brokers.
  
 *Measure (calculated each hour):*
  
-The percentage of WNM messages received by the Sensor Centre Global Broker within the cut-off time of 60 seconds, compared to the baseline, is assessed using a randomized sample of approximately 10 per cent of messages. The number of messages received by the Sensor Centre Global Broker within the cutoff time is recorded using the metric `wmo_wis2_scgb_messages_received_total`. The baseline is the highest number of messages received from any Global Broker, as recorded by the SCGB instance, within the previous hour. A message is considered "missed" if a Sensor Centre Global Broker has not received that message from a Global Broker within 60-seconds of it first being published by any other Global Broker.
+The percentage of WNM messages received by the Sensor Centre Global Broker within the cut-off time of 60 seconds, compared to the baseline, is assessed using a randomized sample of approximately 10 per cent of messages. The number of messages received by the Sensor Centre Global Broker within the cutoff time is recorded using the metric `wmo_wis2_scgb_messages_received_total`. The baseline is the highest number of messages received from any Global Broker, as recorded by the SCGB instance, within the previous hour. A message is considered "missed" if a Sensor Centre Global Broker has not received that message from a Global Broker within 60-seconds of it first being received from any other Global Broker.
  
 *KPI evaluation (hourly):* 
 
