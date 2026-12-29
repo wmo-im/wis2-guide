@@ -171,6 +171,7 @@ urn:wmo:md:ch-meteoswiss:climate-monthly,data/core/climate/surface-based-observa
 urn:wmo:md:ch-meteoswiss:synop-10min,data/core/weather/surface-based-observations/synop
 urn:wmo:md:ch-meteoswiss:synop-1h,data/core/weather/surface-based-observations/synop
 urn:wmo:md:ch-meteoswiss:temp,data/core/weather/surface-based-observations/temp
+urn:wmo:md:ci-sodexam:aviation-metar,data/recommended/weather/aviation/metar
 urn:wmo:md:ci-sodexam:bx49vd,data/core/weather/surface-based-observations/synop
 urn:wmo:md:ck-metservice:surface-based-observations.temp,data/core/weather/surface-based-observations/temp
 urn:wmo:md:cl-meteochile:climat-monthly,data/core/climate/surface-based-observations/monthly
