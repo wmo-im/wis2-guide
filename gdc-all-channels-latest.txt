@@ -450,6 +450,8 @@ urn:wmo:md:mx-smn:cap-mx,data/core/weather/advisories-warnings
 urn:wmo:md:mx-smn:climat-monthly-daily,data/core/climate/surface-based-observations/daily
 urn:wmo:md:mx-smn:core.surface-based-observations.synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:mx-smn:core.surface-based-observations.temp,data/core/weather/surface-based-observations/temp
+urn:wmo:md:my-metmalaysia:observations.surface.synop-bufr,data/core/weather/surface-based-observations/synop
+urn:wmo:md:my-metmalaysia:observations.surface.temp-bufr,data/core/weather/surface-based-observations/temp
 urn:wmo:md:my-metmalaysia:synop-hourly,data/core/weather/surface-based-observations/synop
 urn:wmo:md:mz-inam:surfaced-based-observations.synop,data/core/weather/surface-based-observations/synop
 urn:wmo:md:na-meteona:synop-dataset,data/core/weather/surface-based-observations/synop
