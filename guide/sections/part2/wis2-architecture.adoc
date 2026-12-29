@@ -97,7 +97,7 @@ Refer to the _Manual on WIS_, Volume II for details.
 * A Global Broker republishes notification messages and monitoring events from every WIS2 Node and Global Service.
 * A Global Broker operates a highly available, high-performance Message Broker.
 * A Global Broker uses the WIS2 Topic Hierarchy, enabling data consumers to easily find topics relevant to their needs.
-* Data consumers should subscribe to notifications and monitoring events from a Global Broker, not directly from the Message Brokers operated by WIS2 Nodes.
+* Data consumers should subscribe to notifications and monitoring events from a Global Broker, not directly to notifications directly from the Message Brokers operated by WIS2 Nodes.
 
 ==== 2.4.3 Global Cache
 * WIS2 incorporates several Global Caches, ensuring the highly resilient distribution of data across the globe.
@@ -135,8 +135,8 @@ Refer to the _Manual on WIS_, Volume II for details.
 * The following parameters are to be used for all MQTT client/server connections and subscriptions:
 ** Message retention: false;
 ** Quality of Service (QoS) of 1;
-** A maximum of 2000 messages to be held in a queue per client.
-* To enable user authentication and authorization, WIS2 Nodes, Global Caches, Global Discovery Catalogues and Global Brokers shall use a user and password based mechanism.
+** A maximum of 2 000 messages to be held in a queue per client.
+* To enable user authentication and authorization, WIS2 Nodes, Global Caches, Global Discovery Catalogues and Global Brokers shall use a user-based and password-based mechanism.
 * To improve the overall level of security of WIS2, the secure version of the MQTT protocol is preferred. If used, the certificate must be valid.
 * The standard Transmission Control Protocol (TCP) ports to be used are 8883 for Secure MQTT (MQTTS) and 443 for Secure Web Socket (WSS).
 

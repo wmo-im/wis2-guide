@@ -20,7 +20,7 @@ Once the scope of the datasets has been determined, the applicable data policy h
 
 Discovery metadata is the mechanism by which data publishers tell potential consumers about their data, how it may be accessed, and any conditions they may place on the use of those data.
 
-Each dataset that is published must have an associated discovery metadata record. This record is encoded as GeoJSON (See RFC 7946footnote:[See RFC 7946 - The GeoJSON Format: https://datatracker.ietf.org/doc/html/rfc7946.]) and must conform to the specification given in the _Manual on WIS_, Volume II - Appendix F. WMO Core Metadata Profile (Version 2).
+Each dataset that is published must have an associated discovery metadata record. This record is encoded as GeoJSON (RFC 7946footnote:[See RFC 7946 - The GeoJSON Format: https://datatracker.ietf.org/doc/html/rfc7946.]) and must conform to the specification given in the _Manual on WIS_, Volume II - Appendix F. WMO Core Metadata Profile (Version 2).
 
 Copies of all discovery metadata records from WIS2 are held in the Global Discovery Catalogues, where data consumers can search and browse to find data that is of interest to them. 
 
@@ -66,7 +66,7 @@ Another approach to enhance the usability of the data is to complement the colle
 * Web Accessible Folders (WAF) and README files: A web-based folder structure listing the data object files by name, where each folder contains a formatted README file describing the folder contents;
 * SpatioTemporal Asset Catalog (STAC)footnote:[See STAC: SpatioTemporal Asset Catalogs: https://stacspec.org/en.]: A community standard based on GeoJSON to describe geospatial data files that can be easily indexed, browsed and accessed. Free and open source tools present STAC records (one for each data object file) through a web-based, browsable user interface.
 
-When publishing collections of data, it is tempting to package content into zip or submission information package (SIP)footnote:[See https://www.iasa-web.org/tc04/submission-information-package-sip or https://user.eumetsat.int/resources/user-guides/formats.] resources - perhaps even to package the entire collection, including folders, into a single resource. Similarly, WMO formats such as GRIB and BUFR allow multiple data objects (such as fields or observations) to be packed into a single file. Downloading a single resource is convenient for many users, but the downside is that the user must download the entire resource and then unpack/decompress it. The convenience of downloading fewer resources must be balanced against the cost of forcing users to download data they may not need. The decision should be guided by common practice in the specific domain - for example, only using zip files, SIP resources, or packing files if this is what the users expect.
+When publishing collections of data, it is tempting to package content into zip or submission information package (SIP)footnote:[See https://www.iasa-web.org/tc04/submission-information-package-sip or https://user.eumetsat.int/resources/user-guides/formats.] resources - perhaps even to package the entire collection, including folders, into a single resource. Similarly, WMO formats such as GRIB and BUFR allow multiple data objects (such as fields or observations) to be packed into a single file. Downloading a single resource is convenient for many users, but the downside is that the user must download the entire resource and then unpack/decompress it. The convenience of downloading fewer resources must be balanced against the cost of forcing users to download data they may not need. The decision should be guided by common practice in the specific domain - for example, only using zip files, SIP resources, or packing files, if this is what the users expect.
 
 ===== 1.3.3.3 Providing interactive access to data with APIs
 
@@ -106,7 +106,7 @@ The URL used in the notification message should refer only to the newly added da
 
 The dataset identifier should be included in the notification message (``metadata_id`` property). This allows data consumers receiving the notification to cross reference it with information provided in the discovery metadata for the dataset, for example the conditions of use specified in the data policy, rights, or license.
 
-If controlled access to the data has been implemented (for example, the use of an API key), the download link should include a security object which provides the pertinent information (the access control mechanism used, where or how a data consumer needs to register to request access, and so forth). 
+If controlled access to the data has been implemented (for example, through the use of an API key), the download link should include a security object which provides the pertinent information (the access control mechanism used, where or how a data consumer needs to register to request access, and so forth). 
 
 To ensure that data consumers can easily find the topics they want to subscribe to, data publishers must publish to an authorized topic, as specified in the _Manual on WIS_, Volume II, Appendix D. WIS2 Topic Hierarchy.
 
@@ -118,9 +118,9 @@ Whatever topic is used, the discovery metadata provided to the Global Discovery 
 
 ===== 1.3.3.5 Considerations when providing core data in WIS2
 
-Core data, as specified in the WMO Unified Data Policy (Resolution 1 (Cg-Ext(2021))) are considered essential for the provision of services for the protection of life and property and for the well-being of all nations. Core data is provided on a free and unrestricted basis, without charge and with no conditions on use.
+Core data, as specified in the WMO Unified Data Policy (Resolution 1 (Cg-Ext(2021))) are considered essential for the provision of services for the protection of life and property and for the well-being of all nations. Core data are provided on a free and unrestricted basis, without charge and with no conditions on use.
 
-WIS2 ensures highly available, rapid access to _most_ core data via a collection of Global Caches (see <<_2_4_3_global_cache>>). Global Caches subscribe to notification messages about the availability of new core data published at WIS2 Nodes, download a copy of that data and republish it on a high-performance data server and then discard it after the retention period expires (normally after 24 hoursfootnote:[A Global Cache provides short-term hosting of data. Consequently, it is not an appropriate mechanism to provide access to archives of core data, such as Essential Climate Variables. Providers of such archive data must be prepared to serve such data directly from their WIS2 Node.]). Global Caches do not provide sophisticated APIs. They publish notification messages advertising the availability of data on their caches and allow users to download data via HTTPS using the URL in the notification message.
+WIS2 ensures highly available, rapid access to _most_ core data via a collection of Global Caches (see <<_2_4_3_global_cache>>). Global Caches subscribe to notification messages about the availability of new core data published at WIS2 Nodes, download a copy of the data and republish them on a high-performance data server, then discard the data after the retention period expires (normally after 24 hoursfootnote:[A Global Cache provides short-term hosting of data. Consequently, it is not an appropriate mechanism to provide access to archives of core data, such as Essential Climate Variables. Providers of such archive data must be prepared to serve such data directly from their WIS2 Node.]). Global Caches do not provide sophisticated APIs. They publish notification messages advertising the availability of data on their caches and allow users to download data via HTTPS using the URL in the notification message.
 
 The URL included in a notification message that is used to access core data from a WIS2 Node, or the "canonical" URL, if multiple URLs are provided, must:
 
@@ -149,7 +149,7 @@ Recommended data, as defined in the WMO Unified Data Policy (Resolution 1 (Cg-Ex
 
 Access control should only use the "security schemes" for authentication and authorization specified in OpenAPI.footnote:[See OpenAPI Security Scheme Object: https://spec.openapis.org/oas/v3.1.0#security-scheme-object.]
 
-Where access control is implemented, a ``security`` object should be included in the download links in discovery metadata and notification messages to provide the user with pertinent information about the access control mechanism used and where/how they might register to request access.
+Where access control is implemented, a ``security`` object should be included in download links in discovery metadata and notification messages to provide users with pertinent information about the access control mechanism used and where/how they may register to request access.
 
 Recommended data are never cached by the Global Caches.
 
@@ -193,8 +193,8 @@ Data publishers publishing aviation weather data via WIS2 for onward transmissio
 
 Finally, data publishers should also review the specifications in the _Manual on WIS_, Volume II:
 
-* Appendix D. WIS2 Topic Hierarchy
-* Appendix E. WIS2 Notification Message
+* Appendix D. WIS2 Topic Hierarchy;
+* Appendix E. WIS2 Notification Message;
 * Appendix F. WMO Core Metadata Profile (Version 2)
 
 // include::sections/wis2node.adoc[]
