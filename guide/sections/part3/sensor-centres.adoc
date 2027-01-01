@@ -40,7 +40,7 @@ Therefore, the primary function of a SCGB is to test and evaluate that all GBs i
 
 As a convention, the Sensor Centre for Global Broker centre-id will be ``{tld}-{centre-name}-sensor-centre-global-broker``.
 
-For such a centre operated by Direction de la Météorologie of Congo, the centre-id would be cg-dirmet-sensor-centre-global-cache
+For such a centre operated by Direction de la Météorologie of Congo, the centre-id would be cg-dirmet-sensor-centre-global-cache.
 
 ===== 3.3.2.1 Technical considerations
 

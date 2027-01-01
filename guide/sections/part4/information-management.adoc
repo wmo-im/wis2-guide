@@ -10,7 +10,7 @@ _Note: The term "information" is used in a general sense and includes data and p
 
 High-level guidance on information management practices that apply in the context of information related to the Earth system is provided in this part of the Guide. Detailed technical information, such as the specification of data formats or quality control and assurance methods, is provided in other parts of the Guide and in other WMO publications.  These are referenced where applicable.
 
-The principles of information management are described below. Section <<_4_3_the_information_management_life_cycle>> describes five focus areas.
+The principles of information management are described below. Section <<_4_3_the_information_management_life_cycle>> describes five focus areas:
 
 1. Planning, information creation and acquisition. The creation of information using internal and external data sources and the acquisition of information from various sources.
 2. Representation and metadata. The use of standards to represent metadata, data and information; this is of primary importance to enable the interoperability and long-term usability of the information.
@@ -35,7 +35,7 @@ Specifically, the guidance has five main target audiences across the information
 The effective management of information is essential for WMO centres to deliver operational services and information that is authoritative, seamless, secure and timely. The principles below underpin and provide a framework for information management across the full information life cycle. These principles are independent of the information type and are largely independent of technology; they are therefore expected to remain stable over time.
 
 ===== 4.2.1  Principle 1: Information is a valued asset
-* An information asset is information that has value. This value may be related to the cost of generating and collecting the information, it may be associated with the immediate use of the information, or it may be associated with the longer -term preservation and subsequent reuse of the information.
+* An information asset is information that has value. This value may be related to the cost of generating and collecting the information, it may be associated with the immediate use of the information, or it may be associated with the longer-term preservation and subsequent reuse of the information.
 * This value should be recognizable and quantifiable and the asset should have an identifiable life cycle. Risks associated with, and to, an information asset should also be identified. As such, information management must be considered an integral part of a WMO centre’s responsibilities and needs to be adequately resourced over the full life cycle of the information.
 
 ===== 4.2.2 Principle 2: Information must be managed
@@ -60,7 +60,7 @@ The effective management of information is essential for WMO centres to deliver 
 
 ===== 4.2.5 Principle 5: Information must be well documented
 
-* WMO centres should comprehensively document information processes, policies, and procedures to facilitate broad and long-term use.
+* WMO centres should comprehensively document information processes, policies and procedures to facilitate broad and long-term use.
 * WMO centres should keep documentation up to date to ensure full traceability of processes along the information life cycle, particularly for its creation.
 * Previous versions of the documentation should be retained, versioned, archived and made readily available for future use. In addition, versions should be assigned a unique and persistent identifier for future unambiguous identification.
 
@@ -167,7 +167,7 @@ For information to have value, it must inform users, aid knowledge discovery and
 1. By providing suitable information within the discovery metadata, enabling users to discover and access the information, including licensing information, and to assess whether it meets their requirements;
 2. By providing user guides and documentation on the suitability of the information for different uses, including any technical caveats or restrictions on the use of the information.
 
-For common types of information, the guides may be generic or link to standard documentation. Information on the observations available from WIGOS is provided in the https://library.wmo.int/idurl/4/55063[_Manual on the WMO Integrated Global Observing System_] (WMO-No. 1160) and the https://library.wmo.int/idurl/4/55696[_Guide to the WMO Integrated Global Observing System_] (WMO-No. 1165). This includes information on the expected uses and quality of the data. Similarly, information on the data and products available through the WMO Integrated Processing and Prediction System is provided in the https://library.wmo.int/idurl/4/35703[_Manual on the WMO Integrated Processing and Prediction System_] (formerly the Manual on the Global Data Processing and Forecasting System) (WMO-No. 485).
+For common types of information, the guides may be generic or link to standard documentation. Information on the observations available from WIGOS is provided in the https://library.wmo.int/idurl/4/55063[_Manual on the WMO Integrated Global Observing System_] (WMO-No. 1160) and the https://library.wmo.int/idurl/4/55696[_Guide to the WMO Integrated Global Observing System_] (WMO-No. 1165). This includes information on the expected uses and quality of the data. Similarly, information on the data and products available through the WMO Integrated Processing and Prediction System is provided in the https://library.wmo.int/idurl/4/35703[_Manual on the WMO Integrated Processing and Prediction System_] (formerly, the Manual on the Global Data Processing and Forecasting System) (WMO-No. 485).
 
 For non-standard and specialist products, targeted user guides may be more appropriate. These should be accessible and retrievable via a link within the discovery metadata and should include a plain text summary for the non-technical user. Any user guide should be in addition to the technical documentation described in <<_4_3_3_1_planning_information_creation_and_acquisition>>.
 
@@ -185,7 +185,7 @@ Backup policies and data recovery plans should be documented as part of the info
 
 Business rules governing access to and modification of the information should be clearly documented in the information management plan. These must include the clear specification of the roles and responsibilities of those managing the information. Information on who can authorize the archival and disposal of the information and the processes for doing so should be included. The roles associated with an information resource are standardized as part of the WMO Core Metadata Profile.
 
-The archival and long-term preservation of an information resource should be identified and included in the information management plan. It may take place at a national data centre and/or a WMO centre. WMO centres are recommended for globally exchanged core data and include those centres contributing to the Global Atmosphere Watch, the Global Climate Observing System and Marine Climate Data System (see https://library.wmo.int/idurl/4/41585[_Manual on Marine Meteorological Services_] (WMO-No. 558), Volume I, as well as the WMO World Data Centres and in the _Manual on WIS_, Volume II and those defined in the _Manual on the WMO Integrated Processing and Prediction System_ (formerly the _Manual on the Global Data Processing and Forecasting System_) (WMO-No. 485).
+The archival and long-term preservation of an information resource should be identified and included in the information management plan. It may take place at a national data centre and/or a WMO centre. WMO centres are recommended for globally exchanged core data and include those centres contributing to the Global Atmosphere Watch, the Global Climate Observing System and Marine Climate Data System (see https://library.wmo.int/idurl/4/41585[_Manual on Marine Meteorological Services_] (WMO-No. 558), Volume I, as well as the WMO World Data Centres and those defined in the _Manual on WIS_, Volume II and in the _Manual on the WMO Integrated Processing and Prediction System_ (formerly, the _Manual on the Global Data Processing and Forecasting System_) (WMO-No. 485)).
 
 Earth system information, especially observational data, is often irreplaceable. Other information, while technically replaceable, is often costly to produce and therefore not easily replaceable. This includes outputs from numerical models and simulations. Before an information resource is marked for disposal, careful consideration must be given to whether long-term archival or disposal is more appropriate. This consideration must follow a clearly defined process documented in the information management plan.
 
