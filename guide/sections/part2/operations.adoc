@@ -172,7 +172,7 @@ aviation-specific notifications. See the example below.
 origin/a/wis2/{centre-id}/data/recommended/weather/aviation/qvaci
 ----
 
-For more details on the WIS Topic Hierarchy, see the _Manual on WIS_, Volume II, Appendix D. WIS2 Topic Hierarchy.
+For more details on the WIS2 Topic Hierarchy, see the _Manual on WIS_, Volume II, Appendix D. WIS2 Topic Hierarchy.
 
 WIS Global Brokers subscribe to the local Message Brokers of WIS2 Nodes
 and republish notification messages for global distribution.
@@ -193,7 +193,7 @@ Global Discovery Catalogue subscribes to a Global Broker and downloads
 the discovery metadata from the WIS2 Node using the URL supplied in the
 message.]
 
-.Interactions between the gateway component and WIS2 and SWIM components
+.Interactions between the gateway component and the WIS2 and SWIM components
 image::images/wis2-to-swim-interaction-temp.png[Interactions between the gateway component and the WIS2 and SWIM components]
 
 **Configuration**
@@ -253,7 +253,7 @@ the organizational governance in place.
 
 ====== 2.8.1.1.5 SWIM service
 
-The SWIM aviation weather information service may include of a Message Broker
+The SWIM aviation weather information service may include a Message Broker
 component which implements the Advanced Message Queuing Protocol (AMQP) 1.0 messaging standard.footnote:[See AMQP
 1.0: https://www.amqp.org/resources/specifications.]
 

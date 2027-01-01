@@ -16,7 +16,7 @@ The registration of a WIS2 Node involves the following steps:
 
 * Request to host a WIS2 Node: A request to host a WIS2 Node shall be put forward by the WIS NFP of the country or the territory where the WIS2 Node host centre is located, or, in the case of international organizations, by either the PR with WMO of the country or territory where the centre is located or the president of the relevant organization, if the WMO partner or programme is designated as a DCPC.
 
-* Assign a centre identifier (“centre-id”): The centre-id is an acronym proposed by the Member and endorsed by the WMO Secretariat. It is a single identifier consisting of a top-level domain (TLD) and a centre name and represents the data publisher, distributor or issuing centre of a given dataset or data product/granule (see the Manual on WIS, Volume II – Appendix D. WIS2 Topic Hierarchy). See (<<_2_6_1_2_guidance_on_assigning_a_centre_identifier_for_a_wis2_node>>).
+* Assign a centre identifier (“centre-id”): The centre-id is an acronym proposed by the Member and endorsed by the WMO Secretariat. It is a single identifier consisting of a top-level domain (TLD) and a centre name and represents the data publisher, distributor or issuing centre of a given dataset or data product/granule (see the Manual on WIS, Volume II – Appendix D. WIS2 Topic Hierarchy). See <<_2_6_1_2_guidance_on_assigning_a_centre_identifier_for_a_wis2_node>>.
 
 * Complete the WIS2 register: The WIS NFP shall complete the WIS2 register maintained by the WMO Secretariat.
 * Provide details of the Global Service: The WMO Secretariat provides connection details (such as IP addresses) for the Global Services so that the WIS2 Node can be configured to provide access. 

@@ -97,7 +97,7 @@ Refer to the _Manual on WIS_, Volume II for details.
 * A Global Broker republishes notification messages and monitoring events from every WIS2 Node and Global Service.
 * A Global Broker operates a highly available, high-performance Message Broker.
 * A Global Broker uses the WIS2 Topic Hierarchy, enabling data consumers to easily find topics relevant to their needs.
-* Data consumers should subscribe to notifications and monitoring events from a Global Broker, not directly to notifications directly from the Message Brokers operated by WIS2 Nodes.
+* Data consumers should subscribe to notifications and monitoring events from a Global Broker, not to notifications directly from the Message Brokers operated by WIS2 Nodes.
 
 ==== 2.4.3 Global Cache
 * WIS2 incorporates several Global Caches, ensuring the highly resilient distribution of data across the globe.
