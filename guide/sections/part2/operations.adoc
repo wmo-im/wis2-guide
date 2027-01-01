@@ -4,8 +4,7 @@
 
 Driven by international standards for data discovery, access, and visualization, the WIS2 principles help lower the barrier for WMO Members to weather, climate, and water data. An additional benefit of adopting these standards is that Members are able to provide the same data and access mechanisms to external systems at no extra cost for implementation.  
 
-WIS2 standards are based on industry standards (OGC, W3C, IETF) and allow for broad interoperability.  This means that non-traditional users can also
-use data from WIS2 data in the same manner, without the requirement for specialized software, tools, or applications.
+WIS2 standards are based on industry standards (OGC, World Wide Web Consortium (W3C), IETF) and allow for broad interoperability. This means that non-traditional users can use WIS2 data in the same manner as WMO Members, without the need for specialized software, tools, or applications.
 
 ===== 2.8.1.1 Publishing meteorological data through WIS2 into ICAO SWIM
 
@@ -21,6 +20,8 @@ Specifications for WIS2 are defined in the _Manual on WIS_, Volume II, and furth
 
 During the WIS2 transition phase (2025-2033), meteorological data published
 via WIS2 will automatically be published to GTS via the WIS2-to-GTS gateways.
+
+Comparison of WIS2 and SWIM
 
 |===
 |*WIS2* |*SWIM*
@@ -42,7 +43,7 @@ Where requirements dictate, the organization may provide regional
 capability on behalf of a group of countries or territories.
 
 This section of the Guide outlines how such an organization may efficiently provide the required data/information to the two systems. It proposes an
-interoperability approach between WIS2 and SWIM where meteorological
+interoperability approach between WIS2 and SWIM, where meteorological
 data published via WIS2 can be automatically propagated to SWIM.
 
 This Guide covers only how data from WIS2 can be published into SWIM.
