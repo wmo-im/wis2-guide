@@ -36,7 +36,7 @@ Resolution 1 (Cg-Ext(2021)) describes the Earth system data that are necessary f
 
 WIS2 is the mechanism by which these Earth system data are exchanged.
 
-A common practice when working with data is to group them into datasets. All the data in a dataset share some common characteristics. The Data Catalog Vocabulary (DCAT) defines a dataset as a "collection of data, published or curated by a single agent, and available for access or download in one or more representations".footnote:[See _Data Catalog Vocabulary (DCAT) – Version 3, W3C Recommendation 22 August 2024_ https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset]
+A common practice when working with data is to group them into datasets. All the data in a dataset share some common characteristics. The Data Catalog Vocabulary (DCAT) defines a dataset as a "collection of data, published or curated by a single agent, and available for access or download in one or more representations".footnote:[See _Data Catalog Vocabulary (DCAT) – Version 3, W3C Recommendation 22 August 2024_ https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset.]
 
 Why is this important? The single agent (such as an organization) responsible for managing the collection ensures consistency among the data. For example, in a dataset:
 

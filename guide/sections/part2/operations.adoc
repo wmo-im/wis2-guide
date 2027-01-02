@@ -37,20 +37,13 @@ resources (that is, information) are available therein.
 AMQPfootnote:[AMQP 1.0 is one of the protocols proposed in the draft PANS-IM.]
 |===
 
-An organization (for example, the National Meteorological Service) that is
-responsible for providing meteorological data to WIS2 may be designated by the ICAO Contracting State as a responsible entity for providing aeronautical meteorological information into SWIM.
-Where requirements dictate, the organization may provide regional
-capability on behalf of a group of countries or territories.
+An organization (for example, the National Meteorological Service) that is responsible for providing meteorological data to WIS2 may be designated by the ICAO Contracting State as a responsible entity for providing aeronautical meteorological information into SWIM. Where requirements dictate, the organization may provide regional capability on behalf of a group of countries or territories.
 
-This section of the Guide outlines how such an organization may efficiently provide the required data/information to the two systems. It proposes an
-interoperability approach between WIS2 and SWIM, where meteorological
-data published via WIS2 can be automatically propagated to SWIM.
+This section of the Guide outlines how such an organization may efficiently provide the required data/information to the two systems. It proposes an interoperability approach between WIS2 and SWIM, where meteorological data published via WIS2 can be automatically propagated to SWIM.
 
-This Guide covers only how data from WIS2 can be published into SWIM.
-It does not address the consumption of information from SWIM services.
+This Guide covers only how data from WIS2 can be published into SWIM. It does not address the consumption of information from SWIM services.
 
-It also does not cover details regarding the implementation of the SWIM
-services - including, but not limited to:
+It also does not cover details regarding the implementation of the SWIM services - including, but not limited to:
 
 * Mechanisms used by SWIM to discover service providers and services;
 * Specifications of SWIM data messages;
@@ -78,7 +71,7 @@ to SWIM.
 ====== 2.8.1.1.2 Data types and format
 
 Specifications for aeronautical meteorological information are provided in ICAO
-Annex 3 and other relevant guidance materials. The ICAO Meteorological Information Exchange Model (IWXXM) format (FM 205)footnote:[IWXXM (FM 205) is defined in the _Manual on Codes_ (WMO-No. 306), Volume I.3.] is to be used for encoding aeronautical meteorological information in SWIM.
+Annex 3 and other relevant guidance materials. The ICAO Meteorological Information Exchange Model (IWXXM) format (FM205)footnote:[IWXXM (FM205) is defined in the _Manual on Codes_ (WMO-No. 306), Volume I.3.] is to be used for encoding aeronautical meteorological information in SWIM.
 
 ====== 2.8.1.1.3 Publishing meteorological data via WIS2
 For meteorological data to be published from WIS2 to SWIM, the organization
@@ -114,11 +107,8 @@ and prediction efforts.
 Recommended data:
 
 * May be subject to conditions on use and reuse;
-* May have access controlsfootnote:[WIS2 follows OpenAPI recommendations
-regarding the security schemes for authenticated
-access - either HTTP authentication, API keys, OAuth2 or OpenID
-Connect Discovery. For more information, see
-OpenAPI Security Scheme Object: https://spec.openapis.org/oas/v3.1.0#security-scheme-object.]footnote:[WIS2 does not provide any guidance on use of Public Key Infrastructure (PKI).] applied at the WIS2 Node;
+* May have access controlsfootnote:[WIS2 follows OpenAPI recommendations regarding the security schemes for authenticated access - either HTTP authentication, API keys, OAuth2 or OpenID
+Connect Discovery. For more information, see OpenAPI Security Scheme Object: https://spec.openapis.org/oas/v3.1.0#security-scheme-object.]footnote:[WIS2 does not provide any guidance on use of Public Key Infrastructure (PKI).] applied at the WIS2 Node;
 * Are not cached within WIS2 by the Global Caches.footnote:[Global
 Caches enable the highly available, low-latency distribution of core data.
 Given that core data is provided on a free and unrestricted basis,
@@ -157,14 +147,14 @@ refers to the data resource using this URL.footnote:[Where the data
 resource does not exceed 4 Kb, it may be embedded in the
 notification message.]
 
-For more details on the WIS2 Notification Message, see the _Manual on WIS_, Volume II, Appendix E. WIS2 Notification Message.
+For more details on the WIS2 Notification Message, see the _Manual on WIS_, Volume II - Appendix E. WIS2 Notification Message.
 
 The notification message must be published to the proper topic on the
 Message Broker. WIS2 defines a standard topic hierarchy to ensure
 that data are published consistently by all WIS2 Nodes. Notification
 messages for aviation data should be published on a specific topic
 allowing a data consumer, such as the gateway, to subscribe only to
-aviation-specific notifications. See the example below.
+aviation-specific notifications. See the example below:
 
 .Example topic used to publish notifications about quantitative volcanic ash concentration information:
 [source,text]
@@ -219,7 +209,7 @@ reduce latency.]
 ** Parse the notification message, discarding duplicate messages already
 processed;
 ** Download the data resource from the WIS2
-Nodefootnote:[The WIS2 Node may control access to data. If this is the case, the gateway component will need to be implemented accordingly] using the URL in the message - the
+Nodefootnote:[The WIS2 Node may control access to data. If this is the case, the gateway component will need to be implemented accordingly.] using the URL in the message - the
 resource should be in IWXXM format;
 ** Create a new data message as per the SWIM specifications, including
 the unique identifier extracted from the data resourcefootnote:[In case
@@ -304,8 +294,7 @@ and federation.
 
 ODIS dataset records will be made available using the WCMP2 standard and provided
 as objects available via HTTP for ingest, validation and publication to the Global Discovery Catalogues as a
-federated catalogue.  ODIS data will be published as recommended data as per the WMO Unified Data Policy (Resolution 1 (Cg-Ext(2021))).
-(See Figure 4)
+federated catalogue.  ODIS data will be published as recommended data as per the WMO Unified Data Policy (Resolution 1 (Cg-Ext(2021))) (See Figure 4).
 
 .WIS2 and ODIS metadata and catalogue interoperability
 image::images/wis2-odis-metadata-discovery-interop.png[Figure 4. WIS2 and ODIS metadata and catalogue interoperability]

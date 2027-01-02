@@ -248,7 +248,7 @@ wmo-resource-catalogue provides the functionality required for the Global Discov
 * Metrics reporting;
 * Implementation of metrics.
 
-wmo-resource-catalogue is managed as a free and open source project. Source code, issue tracking and discussions are hosted openly on GitHub: https://github.com/wmo-im/wmo-resource-catalogue.
+wmo-resource-catalogue is managed as a free and open-source project. Source code, issue tracking and discussions are hosted openly on GitHub: https://github.com/wmo-im/wmo-resource-catalogue.
 
 ==== 2.7.6 Global Monitor
 
