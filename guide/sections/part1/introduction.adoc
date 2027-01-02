@@ -30,7 +30,7 @@ It is important to note that hosting data and services on the cloud does not aff
 
 ==== 1.1.4 Why are datasets so important?
 
-WMO enables the international exchange of observations and model data for all Earth-system disciplines.
+WMO enables the international exchange of observations and model data for all Earth system disciplines.
 
 Resolution 1 (Cg-Ext(2021)) describes the Earth system data that are necessary for efforts to monitor, understand and predict the weather and climate – including the hydrological cycle, the atmospheric environment and space weather.
 

@@ -51,7 +51,7 @@ A Global Replay provides access and subscription to past WIS Notification Messag
 * A Global Replay will remove notification messages after the required retention period.
 * A Global Replay will remove monitoring events after the required retention period.
 * A Global Replay may choose to implement access control for controlling usage.
-* As a convention Global Replay centre-id will be ``tld-{centre-name}-global-replay``.
+* As a convention Global Replay centre-id will be ``{tld}-{centre-name}-global-replay``.
 
 ===== 3.2.1.3 Global Replay Reference Implementation: wis2-grep
 
